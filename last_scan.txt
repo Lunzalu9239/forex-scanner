@@ -1,37 +1,47 @@
 
-=== EURUSD  |  last close 1.0787  |  date 2026-12-11 ===
-  [unproven ] Trend following (EMA 20/50): SELL  (past win rate 53% over 100 signals, avg +0.06%/trade)
-  [unproven ] MACD momentum: BUY  (past win rate 45% over 187 signals, avg -0.09%/trade)
-  [unproven ] RSI reversal (30/70): BUY  (past win rate 53% over 62 signals, avg +0.09%/trade)
+=== EURUSD  |  last close 1.0746  |  date 2026-12-14 ===
+  [unproven ] Trend following (EMA 20/50): SELL  (past win rate 54% over 100 signals, avg +0.08%/trade)
+  [unproven ] MACD momentum: SELL  (past win rate 45% over 185 signals, avg -0.10%/trade)
+  [unproven ] 20-day breakout: SELL  (past win rate 40% over 86 signals, avg -0.11%/trade)
+  [unproven ] RSI reversal (30/70): BUY  (past win rate 53% over 62 signals, avg +0.12%/trade)
+  [unproven ] Bollinger band reversal: BUY  (past win rate 55% over 128 signals, avg -0.02%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== GBPUSD  |  last close 1.2918  |  date 2026-12-11 ===
-  [unproven ] Trend following (EMA 20/50): SELL  (past win rate 51% over 103 signals, avg +0.00%/trade)
+=== GBPUSD  |  last close 1.2849  |  date 2026-12-14 ===
+  [unproven ] Trend following (EMA 20/50): SELL  (past win rate 52% over 106 signals, avg +0.01%/trade)
   [unproven ] MACD momentum: SELL  (past win rate 57% over 161 signals, avg +0.14%/trade)
   [unproven ] 20-day breakout: SELL  (past win rate 45% over 97 signals, avg -0.01%/trade)
+  [unproven ] RSI reversal (30/70): BUY  (past win rate 48% over 48 signals, avg -0.12%/trade)
+  [unproven ] Bollinger band reversal: BUY  (past win rate 47% over 118 signals, avg -0.00%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== USDJPY  |  last close 161.3670  |  date 2026-12-11 ===
-  [unproven ] Trend following (EMA 20/50): BUY  (past win rate 48% over 98 signals, avg +0.09%/trade)
-  [unproven ] MACD momentum: BUY  (past win rate 46% over 185 signals, avg -0.04%/trade)
+=== USDJPY  |  last close 161.8080  |  date 2026-12-14 ===
+  [unproven ] Trend following (EMA 20/50): BUY  (past win rate 48% over 97 signals, avg +0.09%/trade)
+  [unproven ] MACD momentum: BUY  (past win rate 46% over 184 signals, avg -0.04%/trade)
+  [unproven ] 20-day breakout: BUY  (past win rate 53% over 73 signals, avg +0.13%/trade)
+  [SUPPORTED] RSI reversal (30/70): SELL  (past win rate 61% over 59 signals, avg +0.27%/trade)
+  -> Suggested move: SELL | stop-loss near 163.0937 (1.5x ATR) | plan to exit after ~5 days
+
+=== AUDUSD  |  last close 0.6456  |  date 2026-12-14 ===
+  [unproven ] Trend following (EMA 20/50): SELL  (past win rate 49% over 108 signals, avg -0.23%/trade)
+  [unproven ] MACD momentum: SELL  (past win rate 53% over 164 signals, avg -0.01%/trade)
+  [unproven ] 20-day breakout: SELL  (past win rate 37% over 89 signals, avg -0.40%/trade)
+  [unproven ] RSI reversal (30/70): BUY  (past win rate 59% over 54 signals, avg +0.16%/trade)
+  [unproven ] Bollinger band reversal: BUY  (past win rate 49% over 101 signals, avg -0.04%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== AUDUSD  |  last close 0.6527  |  date 2026-12-11 ===
-  [unproven ] Trend following (EMA 20/50): SELL  (past win rate 49% over 109 signals, avg -0.24%/trade)
-  [unproven ] MACD momentum: BUY  (past win rate 53% over 165 signals, avg -0.01%/trade)
-  [SUPPORTED] RSI reversal (30/70): BUY  (past win rate 61% over 54 signals, avg +0.20%/trade)
-  -> Suggested move: BUY | stop-loss near 0.6436 (1.5x ATR) | plan to exit after ~5 days
-
-=== USDCHF  |  last close 0.8627  |  date 2026-12-11 ===
-  [unproven ] Trend following (EMA 20/50): BUY  (past win rate 43% over 122 signals, avg -0.12%/trade)
-  [unproven ] MACD momentum: BUY  (past win rate 47% over 159 signals, avg +0.02%/trade)
-  [unproven ] RSI reversal (30/70): SELL  (past win rate 58% over 55 signals, avg -0.12%/trade)
+=== USDCHF  |  last close 0.8668  |  date 2026-12-14 ===
+  [unproven ] Trend following (EMA 20/50): BUY  (past win rate 46% over 123 signals, avg -0.11%/trade)
+  [unproven ] MACD momentum: BUY  (past win rate 46% over 157 signals, avg +0.03%/trade)
+  [unproven ] 20-day breakout: BUY  (past win rate 45% over 77 signals, avg -0.03%/trade)
+  [unproven ] RSI reversal (30/70): SELL  (past win rate 57% over 54 signals, avg -0.13%/trade)
   [unproven ] Bollinger band reversal: SELL  (past win rate 55% over 110 signals, avg -0.04%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== USDCAD  |  last close 1.4380  |  date 2026-12-11 ===
-  [unproven ] Trend following (EMA 20/50): BUY  (past win rate 52% over 116 signals, avg -0.01%/trade)
-  [unproven ] MACD momentum: SELL  (past win rate 46% over 165 signals, avg -0.10%/trade)
+=== USDCAD  |  last close 1.4425  |  date 2026-12-14 ===
+  [unproven ] Trend following (EMA 20/50): BUY  (past win rate 53% over 116 signals, avg +0.00%/trade)
+  [unproven ] MACD momentum: BUY  (past win rate 47% over 162 signals, avg -0.08%/trade)
+  [unproven ] 20-day breakout: BUY  (past win rate 45% over 93 signals, avg -0.09%/trade)
   [unproven ] Bollinger band reversal: SELL  (past win rate 43% over 118 signals, avg -0.09%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
