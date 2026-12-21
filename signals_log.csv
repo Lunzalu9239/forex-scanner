@@ -676,3 +676,18 @@ date,pair,strategy,side,price,verdict
 2026-12-18,USDCAD,Trend following (EMA 20/50),BUY,1.44401,unproven
 2026-12-18,USDCAD,MACD momentum,BUY,1.44401,unproven
 2026-12-18,USDCAD,20-day breakout,BUY,1.44401,unproven
+2026-12-21,EURUSD,Trend following (EMA 20/50),SELL,1.07112,unproven
+2026-12-21,EURUSD,MACD momentum,SELL,1.07112,unproven
+2026-12-21,EURUSD,20-day breakout,SELL,1.07112,unproven
+2026-12-21,GBPUSD,Trend following (EMA 20/50),SELL,1.27913,unproven
+2026-12-21,GBPUSD,MACD momentum,SELL,1.27913,unproven
+2026-12-21,GBPUSD,RSI reversal (30/70),BUY,1.27913,unproven
+2026-12-21,USDJPY,Trend following (EMA 20/50),BUY,161.502,unproven
+2026-12-21,USDJPY,MACD momentum,BUY,161.502,unproven
+2026-12-21,AUDUSD,Trend following (EMA 20/50),SELL,0.64826,unproven
+2026-12-21,AUDUSD,MACD momentum,SELL,0.64826,unproven
+2026-12-21,USDCHF,Trend following (EMA 20/50),BUY,0.86663,unproven
+2026-12-21,USDCHF,MACD momentum,BUY,0.86663,unproven
+2026-12-21,USDCAD,Trend following (EMA 20/50),BUY,1.44226,unproven
+2026-12-21,USDCAD,MACD momentum,BUY,1.44226,unproven
+2026-12-21,USDCAD,20-day breakout,BUY,1.44226,unproven
