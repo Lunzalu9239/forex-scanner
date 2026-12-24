@@ -1,31 +1,31 @@
 
-=== EURUSD  |  last close 1.0684  |  date 2026-12-23 ===
+=== EURUSD  |  last close 1.0693  |  date 2026-12-24 ===
   [unproven ] Trend following (EMA 20/50): SELL  (past win rate 56% over 98 signals, avg +0.10%/trade)
-  [unproven ] MACD momentum: SELL  (past win rate 46% over 186 signals, avg -0.09%/trade)
+  [unproven ] MACD momentum: BUY  (past win rate 46% over 186 signals, avg -0.09%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== GBPUSD  |  last close 1.2757  |  date 2026-12-23 ===
+=== GBPUSD  |  last close 1.2779  |  date 2026-12-24 ===
   [unproven ] Trend following (EMA 20/50): SELL  (past win rate 53% over 103 signals, avg +0.02%/trade)
   [unproven ] MACD momentum: SELL  (past win rate 58% over 162 signals, avg +0.14%/trade)
   [unproven ] RSI reversal (30/70): BUY  (past win rate 43% over 51 signals, avg -0.18%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== USDJPY  |  last close 161.7530  |  date 2026-12-23 ===
+=== USDJPY  |  last close 161.9610  |  date 2026-12-24 ===
   [unproven ] Trend following (EMA 20/50): BUY  (past win rate 48% over 100 signals, avg +0.10%/trade)
   [unproven ] MACD momentum: SELL  (past win rate 46% over 184 signals, avg -0.05%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== AUDUSD  |  last close 0.6494  |  date 2026-12-23 ===
+=== AUDUSD  |  last close 0.6518  |  date 2026-12-24 ===
   [unproven ] Trend following (EMA 20/50): SELL  (past win rate 49% over 112 signals, avg -0.25%/trade)
   [unproven ] MACD momentum: BUY  (past win rate 51% over 166 signals, avg -0.04%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== USDCHF  |  last close 0.8662  |  date 2026-12-23 ===
+=== USDCHF  |  last close 0.8651  |  date 2026-12-24 ===
   [unproven ] Trend following (EMA 20/50): BUY  (past win rate 45% over 120 signals, avg -0.11%/trade)
-  [unproven ] MACD momentum: BUY  (past win rate 47% over 156 signals, avg +0.03%/trade)
+  [unproven ] MACD momentum: SELL  (past win rate 47% over 156 signals, avg +0.03%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
 
-=== USDCAD  |  last close 1.4368  |  date 2026-12-23 ===
+=== USDCAD  |  last close 1.4364  |  date 2026-12-24 ===
   [unproven ] Trend following (EMA 20/50): BUY  (past win rate 51% over 118 signals, avg -0.01%/trade)
   [unproven ] MACD momentum: SELL  (past win rate 46% over 167 signals, avg -0.13%/trade)
   -> Suggested move: NO TRADE (no strategy with a proven history is active)
